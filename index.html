@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Новостной портал</title>
+    <!-- Подключение внешнего файла стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Новостной портал</div>
+    <div class="menu">
+        <a href="#">Главная</a>
+        <a href="#">Новости</a>
+        <a href="#">Контакты</a>
+    </div>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h3>Категории</h3>
+        <ul class="category-list">
+            <li><a href="#">Мир</a></li>
+            <li><a href="#">IT-новости</a></li>
+            <li><a href="#">Спорт</a></li>
+            <li><a href="#">Финансы</a></li>
+            <li><a href="#">Кино</a></li>
+        </ul>
+    </aside>
+
+    <main class="news">
+        <div class="news-card">
+            <img src="img/consol.jpg" alt="Новостное изображение">
+            <div class="news-content">
+                <p class="date">9 апреля 2026</p>
+                <h3>Новая игровая консоль выйдет осенью</h3>
+                <p>Производитель обещает улучшенную графику, высокую производительность и поддержку виртуальной реальности.</p>
+            </div>
+        </div>
+
+        <div class="news-card">
+            <img src="img/sputnik.jpg" alt="Новостное изображение">
+            <div class="news-content">
+                <p class="date">8 апреля 2026</p>
+                <h3>Запущен спутник для изучения климата</h3>
+                <p>Спутник будет отслеживать изменения температуры и уровня океана для прогнозирования глобальных изменений.</p>
+            </div>
+        </div>
+		
+		<div class="news-card">
+            <img src="img/it.jpg" alt="Новостное изображение">
+            <div class="news-content">
+                <p class="date">7 апреля 2026</p>
+                <h3>В Европе вырос спрос на IT-специалистов</h3>
+                <p>Компании активно ищут веб-разработчиков и дизайнеров интерфейсов, предлагая гибкий график и достойную зарплату.</p>
+            </div>
+        </div>
+    </main>
+
+    <aside class="right">
+        <div class="weather">
+            <h3>Погода</h3>
+            <div style="display:flex; justify-content: space-between; align-items:center;">
+                <span class="city">Минск</span>
+                <span class="temp">+12°C</span>
+            </div>
+            <div style="color:#666; font-size:14px;">Облачно, ветер 3 м/с</div>
+        </div>
+
+        <div class="ad">
+            <h3>Реклама №1</h3>
+            <div class="ad-box">Рекламный баннер</div>
+        </div>
+
+        <div class="ad">
+            <h3>Реклама №2</h3>
+            <div class="ad-box">Рекламный баннер</div>
+        </div>
+    </aside>
+
+</div>
+
+<footer>
+    <div class="footer-contacts">
+        <span>Email: info@newsportal.by</span>
+        <span>Тел: +375 (29) 111-22-33</span>
+        <span>Адрес: г. Минск, ул. Зеленая, 10</span>
+    </div>
+	
+    <div class="footer-links">
+        <a href="#">О нас</a>
+        <a href="#">Рекламодателям</a>
+        <a href="#">Вакансии</a>
+        <a href="#">Политика конфиденциальности</a>
+    </div>
+
+    <div class="copyright">
+        &copy; 2026 Новостной портал. Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>
